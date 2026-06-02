@@ -1,0 +1,9 @@
+scene:
+  name: e2e-smoke
+objects:
+  - id: dot
+    context: canvas
+    type: circle
+    position: { x: 100, y: 100 }
+    size: { radius: 20 }
+    style: { fillStyle: "#3ba1ff" }
