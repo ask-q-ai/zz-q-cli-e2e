@@ -1,0 +1,22 @@
+{
+  "version": "2",
+  "kind": "visman",
+  "id": "zz-q-cli-e2e",
+  "name": "zz-q-cli-e2e",
+  "description": "q marketplace CLI e2e smoke package (safe to delete).",
+  "category": "visman-scene",
+  "author": "q-cli-e2e",
+  "tags": [
+    "q-visman"
+  ],
+  "entry": {
+    "path": "scene.yaml",
+    "type": "visman-scene"
+  },
+  "sources": [
+    {
+      "path": "scene.yaml",
+      "type": "visman-scene"
+    }
+  ]
+}
